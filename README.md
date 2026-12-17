@@ -15,17 +15,19 @@ Coleção de páginas web desenvolvidas para aprender os fundamentos de:
 - Estilização responsiva com **CSS3**
 - Interatividade básica com **JavaScript**
 
-## 🗃️ Status da Organização
-⚠️ **Nota sobre os arquivos:**  
-Este projeto ainda está em processo de organização - alguns arquivos estão soltos na raiz enquanto estruturo as pastas. Estou trabalhando para:
+## 🗂️ Estrutura
 
-- [ ] Criar uma estrutura de pastas lógica
-- [ ] Adicionar arquivos restantes
-- [ ] Agrupar páginas relacionadas
+```
+├── index.html        → página inicial com links para todos os exercícios
+├── curriculo/        → sistema de currículos: login, menu, dados pessoais, formação e experiências
+├── galeria/          → três páginas com imagens ligadas entre si
+├── lampada/          → acender e apagar a lâmpada com JavaScript
+└── exercicios/       → formulário e exibição de imagem
+```
 
-*"Organização é o primeiro passo para a manutenção!"* ✨
+## ▶️ Como ver
 
-(Atualizado em: 22/11/2024)
+Baixe o repositório e abra o `index.html` no navegador. Ele tem links para todas as páginas.
 
 ## 👥 Contribuição
 Projeto desenvolvido por:
